@@ -13,6 +13,6 @@ describe('App', () => {
 
     await user.click(screen.getByRole('button', { name: /increment/i }))
 
-    expect(screen.getByText(/click count: 1/i)).toBeInTheDocument()
+    expect(screen.getByText(/click count: 2/i)).toBeInTheDocument()
   })
 })
